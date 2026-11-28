@@ -1,13 +1,27 @@
 {
+  "enabledPlugins": {
+    "i-have-adhd@i-have-adhd": true,
+    "octo@nyldn-plugins": true,
+    "ecc@ecc": true
+  },
   "extraKnownMarketplaces": {
+    "i-have-adhd": {
+      "source": {
+        "source": "github",
+        "repo": "ayghri/i-have-adhd"
+      }
+    },
+    "nyldn-plugins": {
+      "source": {
+        "source": "git",
+        "url": "https://github.com/nyldn/plugins.git"
+      }
+    },
     "ecc": {
       "source": {
         "source": "github",
         "repo": "affaan-m/everything-claude-code"
       }
     }
-  },
-  "enabledPlugins": {
-    "ecc@ecc": true
   }
 }
